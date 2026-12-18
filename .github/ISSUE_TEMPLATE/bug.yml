@@ -1,0 +1,20 @@
+name: Something isn't working
+description: Tell us what happened in AEZ for Mac
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: What you asked AEZ to do, and what it did instead. }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: AEZ version, description: "AEZ › About AEZ", placeholder: "1.0.0" }
+    validations: { required: true }
+  - type: input
+    id: macos
+    attributes: { label: macOS version, placeholder: "macOS 26.2" }
+  - type: dropdown
+    id: model
+    attributes: { label: Which model?, options: [A model on my Mac, An account I already have, My own key, Not sure] }
+  - type: markdown
+    attributes: { value: "Please don't paste keys, passwords or private screenshots here." }
