@@ -43,7 +43,7 @@ Press **Esc twice** at any time to stop AEZ. Full guide: [aezroix.com/desktop/ho
 ### Requirements
 - A Mac with Apple silicon
 - macOS 14 or later
-- About 400 MB of free space, plus room for a local model if you choose one
+- About 330 MB of free space, plus room for a local model if you choose one (a few GB)
 
 ## Asks first
 Before anything you can't take back (send, buy, pay, delete, submit, sign in), AEZ stops and asks you. The question can't be switched off in AEZ, and a connected agent can't answer it for you.
@@ -73,7 +73,7 @@ spctl -a -vv /Applications/AEZ.app
 ## Privacy, in plain words
 - You choose the model. With one on your Mac, your screen goes only to that model. With a cloud model, that provider sees what you share with it, and AEZ tells you so before the first task.
 - Your key is kept in your Mac's Keychain and only goes to the provider you picked. Never to us.
-- No account is needed to use AEZ.
+- No AEZ account is needed.
 
 ## Windows
 A fuller version for Windows is coming soon.
